@@ -133,7 +133,6 @@ def run_benchmark():
                     solver_times = []
                     
                     for s in active_solvers:
-                        # Modified regex to capture negative values and "-inf"
                         m = re.search(rf'{s}\s+\|\s*([^\s]+)\s*\|.*\|\s+([0-9.]+)\s*[a-z]*\s*$', output, re.M)
                         if m:
                             current_opts.append(m.group(1))

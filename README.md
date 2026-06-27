@@ -17,3 +17,7 @@ This is the code for my masters thesis. Without context, it is just gibberish. I
 
 # Benchmark result
 the bench result in the thesis was the result /benchmark/detailed-bench/results/benchmark_realworld_20260514_170530_first200.csv
+
+# Sources and AI usage
+Most script code is AI generated, verified and tested rigorously by me. 
+Many abstract argumentation clingo solutions are based on the ASPARTIX system, e.g the calculation of strongly admissible sets, grounded-modern.lp, grounded.lp and complete.lp. See thesis sources for more info.
