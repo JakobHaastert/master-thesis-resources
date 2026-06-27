@@ -1,0 +1,24 @@
+{
+    "approaches": ["modern", "sa"],
+    "pruning": "both",
+    "timeout": 20,
+    "repeat": 1,
+    "seed": 42,
+    "clingo_randomize": false,
+    "clingo_random_freq": 0.05,
+    "clingo_threads": -1,
+    "max_afs": null,
+    "first_afs": 200,
+    "consecutive_timeout_limit": 100,
+    "skip_classification_timeout": 60,
+    "synthetic": null,
+    "synthetic-if-applies": "70:90:10",
+    "output": null,
+
+    "plot_style": "cactus",
+    "plot_scale": "linear",
+    "plot_compare": "pruning",
+    "plot_no_show": false,
+    "plot_csv": null,
+    "plot_configs": ["modern_prune", "sa_prune"]
+}

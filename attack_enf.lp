@@ -1,0 +1,1 @@
+attack_enf(X) :- mAtt(X,Y), enf(Y).
