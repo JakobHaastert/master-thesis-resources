@@ -12,7 +12,7 @@ This is the code for my masters thesis. Without context, it is just gibberish. I
   - `--max-resources`: raise process priority and resource limits.
   - `--debug`: enable debug-oriented behavior.
   - `-h`, `--help`: show the full command-line help.
-- Example: `python attdel-advanced-python-approach.py --modern --sa --repetitions 3 --prune --show-models`
+- Example: `python calc_attdel.py --modern --sa --repetitions 3 --prune --show-models`
 - For benchmarking, place the AFs from [here](https://zenodo.org/records/17949380) into the benchmark/detailed-bench/AFs folder and run bench-realworld.py. You can modify the run using the config.json
 
 # Benchmark result
